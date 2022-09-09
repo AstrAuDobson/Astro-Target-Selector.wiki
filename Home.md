@@ -21,7 +21,8 @@ Dans le menu "Outils/Paramètres de l'observation", vous pouvez définir vos par
 _Configuration Générale/Commande à distance - Charger au démarrage_ <br>
 
 <br>
-**Dans Carte de Ciel:**  vérifier que le serveur est actif<br>
+
+**Dans Carte de Ciel :**  vérifier que le serveur est actif<br>
 
 
 
