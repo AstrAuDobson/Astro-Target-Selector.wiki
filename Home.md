@@ -30,3 +30,11 @@ _Configuration/Général/Serveur_<br><br>
 
 
 
+# Utilisation
+Vous pouvez maintenant définir la date et l'heure de départ de la séance photos. <br>
+
+![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_def_date_heure.png)
+
+Cliquer ensuite sur le bouton de rafraîchissement. De nombreuses possibilités vous sont offertes pour affiner votre recherche : nom de l'objet, type, ranking, magintude maximum. Par défaut les objets sont triés par Ranking.<br>
+
+
