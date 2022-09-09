@@ -22,7 +22,9 @@ _Configuration Générale/Commande à distance - Charger au démarrage_ <br>
 
 <br>
 **Dans Carte de Ciel:**  vérifier que le serveur est actif<br>
-![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_config_cdc.png)
+
+
+
 _Configuration/Général/Serveur_<br><br>
 
 
