@@ -16,7 +16,7 @@ Dans le menu "Outils/Paramètres de l'observation", vous pouvez définir vos par
 
 <br>
 
-**Dans Stellarium :** il est nécessaire d'autoriser les contrôle distant<br>
+**Dans Stellarium :** il est nécessaire d'autoriser les contrôle distant  (nota : Stellarium 0.22 n'est pas pris en charge à ce jour).<br>
 ![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_config_stellarium.png)
 _Configuration Générale/Commande à distance - Charger au démarrage_ <br>
 
@@ -36,5 +36,14 @@ Vous pouvez maintenant définir la date et l'heure de départ de la séance phot
 ![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_def_date_heure.png)
 
 Cliquer ensuite sur le bouton de rafraîchissement. De nombreuses possibilités vous sont offertes pour affiner votre recherche : nom de l'objet, type, ranking, magintude maximum. Par défaut les objets sont triés par Ranking.<br>
+
+
+En sélectionnant un objet, un graph présentant l'évolution du temps de pose sur les 2 prochaines heures apparait ainsi que des détails sur l'objet.<br>
+
+![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_graph_horaire.png)
+
+En partie basse de l'écran vous pourrez modifier l'intervalle de temps ainsi que la période de temps sur laquelle vous est proposé l'évolution du temps de pose. <br>
+A gauche, vous avez la possibilité d'afficher l'objet dans Carte du Ciel ou Stellarium.<br>
+Vous constater que le temps de pose monte assez haut, il est à noter que ces valeurs sont issues de formules théoriques, à partir d'une durée X dépendant de votre monture, celle-ci ne sera plus en mesure d'assurer un suivi sidéral suffisamment bon pour ne pas générer de défaut sur vos photos. Un réglage parfait de votre monture est aussi un impératif. <br><br>
 
 
