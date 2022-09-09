@@ -47,3 +47,24 @@ A gauche, vous avez la possibilité d'afficher l'objet dans Carte du Ciel ou Ste
 Vous constater que le temps de pose monte assez haut, il est à noter que ces valeurs sont issues de formules théoriques, à partir d'une durée X dépendant de votre monture, celle-ci ne sera plus en mesure d'assurer un suivi sidéral suffisamment bon pour ne pas générer de défaut sur vos photos. Un réglage parfait de votre monture est aussi un impératif. <br><br>
 
 
+
+# Préparer en amont vos soirées Astro
+
+ATS dispose dans le menu visualisation plusieurs possibilité d'étudier le temps de pose des objets célestes en plus d'une visualisation horaire. Vous allez pouvoir connaître l'évolution sur une nuit, sur un mois et sur une année.<br>
+
+![](https://github.com/AstrAuDobson/Astro-Target-Selector/blob/main/images/ATS_graph_annuel.png)
+
+Dans cet exemple, nous voyons qu'il sera plus favorable de shooter M33 de juillet à septembre que de janvier à mai. Ceci vous permettra de faire une planification sur l'ensemble de l'année.<br><br>
+
+
+
+# Pour aller plus loin
+
+Vous souhaitez savoir comment est construit l'algo d'ATS, voici la vidéo que nous avons fait pour présenter le travail qui marque le début de l'aventure ATS.
+
+https://youtu.be/H4C7xSLKg54
+
+
+
+
+
